@@ -1,0 +1,2 @@
+"""GameZone backend application."""
+
